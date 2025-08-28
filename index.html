@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Contábil e Fiscal - O Pilar da Segurança</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .bg-gradient-custom {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0ea5e9 100%);
+        }
+        
+        .section-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 16px;
+            margin-bottom: 1rem;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2.5rem;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background-color: #e5e7eb;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: -0.4rem;
+            top: 0;
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 50%;
+            background-color: #0ea5e9;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .stat-card {
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background-color: #e5e7eb;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            border-radius: 4px;
+            background: linear-gradient(90deg, #0ea5e9 0%, #1e3a8a 100%);
+            width: 0%;
+            transition: width 2s ease-in-out;
+        }
+        
+        .step-container {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease;
+        }
+        
+        .step-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-gradient-custom text-white">
+        <div class="container mx-auto px-4 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Planejamento Contábil e Fiscal</h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6">O Pilar da Segurança</h2>
+                    <p class="text-xl mb-8">O sucesso de um negócio não se mede apenas pela receita, mas pela solidez e transparência de sua estrutura.</p>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-white p-6 rounded-2xl shadow-2xl floating-element w-80">
+                        <div class="text-center">
+                            <i class="fas fa-chart-line text-5xl text-blue-600 mb-4"></i>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Estrutura Sólida</h3>
+                            <p class="text-gray-600">A parte contábil é a prova de que a operação é profissional, controlada e preparada para a escala.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Estrutura Jurídica Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-sm font-semibold px-4 py-1 rounded-full mb-2">Passo 1</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Estrutura Jurídica: A Escolha Inteligente</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">A escolha da estrutura jurídica é o primeiro passo para a segurança.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <div class="bg-gray-100 p-8 rounded-2xl shadow-md">
+                        <div class="section-icon bg-blue-100 text-blue-800 mx-auto md:mx-0">
+                            <i class="fas fa-building text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Por que o MEI?</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-2 rounded-lg mr-4">
+                                    <i class="fas fa-wallet text-blue-800"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Custo Mínimo</h4>
+                                    <p class="text-gray-600">Pagamento mensal de impostos é fixo e muito baixo, ideal para validar o negócio.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-2 rounded-lg mr-4">
+                                    <i class="fas fa-sliders-h text-blue-800"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Gestão Simplificada</h4>
+                                    <p class="text-gray-600">Processo de abertura e gestão simples para focar nas vendas e construção da marca.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-2 rounded-lg mr-4">
+                                    <i class="fas fa-scale-balanced text-blue-800"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Conformidade Legal</h4>
+                                    <p class="text-gray-600">Operação com CNPJ e emissão de notas fiscais com credibilidade e conformidade.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="bg-blue-50 p-8 rounded-2xl border-l-4 border-blue-600">
+                        <h3 class="text-2xl font-bold mb-4">Microempreendedor Individual</h3>
+                        <p class="text-lg mb-6">Com o capital e a ambição de crescimento que temos, a opção mais inteligente e estratégica para o início da nossa operação é começar como MEI.</p>
+                        
+                        <div class="bg-white p-4 rounded-lg shadow-sm mb-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-semibold">Limite de Faturamento Anual</span>
+                                <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-2 py-1 rounded">R$ 81.000,00</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="mei-progress"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-sm text-gray-600">
+                            <p>✓ Ideal para validação do modelo de negócio</p>
+                            <p>✓ Baixa carga tributária inicial</p>
+                            <p>✓ Processo de abertura simplificado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impostos e Tributos Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-sm font-semibold px-4 py-1 rounded-full mb-2">Passo 2</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Impostos e Tributos: Onde o Dinheiro Vai</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">O regime tributário do MEI unifica todos os impostos em uma única guia mensal, o DAS-MEI.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="stat-card bg-white p-6 rounded-2xl shadow-md text-center">
+                    <div class="section-icon bg-green-100 text-green-800 mx-auto">
+                        <i class="fas fa-receipt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">DAS-MEI</h3>
+                    <p class="text-3xl font-bold text-green-700 mb-2">R$ 76,90</p>
+                    <div class="bg-green-50 p-3 rounded-lg mt-2">
+                        <p class="text-sm font-semibold text-green-800 mb-1">COMPOSIÇÃO:</p>
+                        <p class="text-xs text-green-700">● 5% para INSS (R$ 55,90)</p>
+                        <p class="text-xs text-green-700">● ICMS (valor proporcional)</p>
+                        <p class="text-xs text-green-700">● Taxas municipais</p>
+                    </div>
+                    <p class="text-gray-600 mt-3">Valor mensal fixo para atividade de comércio</p>
+                </div>
+                
+                <div class="stat-card bg-white p-6 rounded-2xl shadow-md text-center">
+                    <div class="section-icon bg-blue-100 text-blue-800 mx-auto">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">INSS</h3>
+                    <p class="text-2xl font-bold text-blue-700 mb-2">72,7% do DAS</p>
+                    <p class="text-3xl font-bold text-blue-700 mb-2">R$ 55,90</p>
+                    <div class="bg-blue-50 p-2 rounded-lg mt-2">
+                        <p class="text-sm text-blue-800">Maior parte destinada à previdência</p>
+                    </div>
+                    <p class="text-gray-600 mt-3">Cobertura previdenciária para o empreendedor</p>
+                </div>
+                
+                <div class="stat-card bg-white p-6 rounded-2xl shadow-md text-center">
+                    <div class="section-icon bg-purple-100 text-purple-800 mx-auto">
+                        <i class="fas fa-percentage text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">ICMS</h3>
+                    <p class="text-2xl font-bold text-purple-700 mb-2">~27,3% do DAS</p>
+                    <p class="text-3xl font-bold text-purple-700 mb-2">R$ 21,00</p>
+                    <div class="bg-purple-50 p-2 rounded-lg mt-2">
+                        <p class="text-sm text-purple-800">Imposto estadual sobre mercadorias</p>
+                    </div>
+                    <p class="text-gray-600 mt-3">Imposto sobre Circulação de Mercadorias e Serviços</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-white p-8 rounded-2xl shadow-md">
+                <h3 class="text-2xl font-bold mb-6 text-center">Custo Fiscal Previsível</h3>
+                <p class="text-lg text-center mb-6">Esse valor garante que você tenha um custo fiscal previsível e totalmente alinhado com o seu plano de negócio.</p>
+                
+                <div class="flex flex-col md:flex-row justify-around items-center">
+                    <div class="text-center mb-6 md:mb-0">
+                        <div class="text-4xl font-bold text-blue-700 mb-2">1</div>
+                        <div class="text-gray-600">Guia Mensal</div>
+                    </div>
+                    
+                    <div class="text-center mb-6 md:mb-0">
+                        <div class="text-4xl font-bold text-blue-700 mb-2">R$ 76,90</div>
+                        <div class="text-gray-600">Valor Fixo</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-blue-700 mb-2">100%</div>
+                        <div class="text-gray-600">Previsibilidade</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquadramento Fiscal Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-sm font-semibold px-4 py-1 rounded-full mb-2">Passo 3</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Enquadramento Fiscal dos Nossos Produtos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Suplementos alimentares enquadrados como comércio varejista.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-stretch">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl h-full">
+                        <h3 class="text-2xl font-bold mb-6">Nossos Produtos</h3>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                                <i class="fas fa-capsules text-3xl text-yellow-600 mb-2"></i>
+                                <h4 class="font-semibold">Cúrcuma</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                                <i class="fas fa-pills text-3xl text-blue-500 mb-2"></i>
+                                <h4 class="font-semibold">Cloreto de Magnésio</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                                <i class="fas fa-tablets text-3xl text-green-500 mb-2"></i>
+                                <h4 class="font-semibold">Condro 1000</h4>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                                <i class="fas fa-capsules text-3xl text-purple-500 mb-2"></i>
+                                <h4 class="font-semibold">Ômega 3</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 md:pl-6">
+                    <div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-600 h-full">
+                        <h3 class="text-2xl font-bold mb-4">Classificação Fiscal</h3>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-semibold text-lg mb-2">Código CNAE</h4>
+                            <div class="bg-white p-4 rounded-lg">
+                                <code class="text-blue-800 font-mono font-bold">4729-6/99</code>
+                                <p class="text-gray-600 mt-2">Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente.</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-lg mb-2">Alinhamento Estratégico</h4>
+                            <p class="text-gray-700">Esta atividade está permitida para o MEI, o que valida nossa estratégia de começar com um regime fiscal simplificado e de baixo custo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Próximo Passo Section -->
+    <section class="py-16 bg-gradient-custom text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-200 text-blue-900 text-sm font-semibold px-4 py-1 rounded-full mb-2">Passo 4</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">O Próximo Passo: A Transição para a Escala</h2>
+                <p class="text-xl max-w-3xl mx-auto">Sua meta de faturamento de R$ 50 mil por mês ultrapassará o limite anual do MEI. Esta é uma celebração do seu sucesso!</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <div class="bg-white bg-opacity-10 p-8 rounded-2xl">
+                        <h3 class="text-2xl font-bold mb-4">Transição Planejada</h3>
+                        <p class="mb-6">Assim que o faturamento se aproximar do limite, faremos a transição de forma planejada e com a assistência de um contador.</p>
+                        
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-700 flex items-center justify-center mr-4">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Crescimento Estratégico</h4>
+                                <p>Demonstra ao investidor que pensamos no crescimento de forma estratégica.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white bg-opacity-20 p-4 rounded-lg mt-6">
+                            <div class="flex justify-between items-center mb-2">
+                                <span>Limite MEI (anual)</span>
+                                <span class="font-semibold">R$ 81.000,00</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Meta de Faturamento (mensal)</span>
+                                <span class="font-semibold">R$ 50.000,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/5">
+                    <div class="bg-white text-blue-900 p-6 rounded-2xl shadow-xl">
+                        <h3 class="text-xl font-bold mb-4 text-center">Linha do Tempo da Transição</h3>
+                        
+                        <div class="timeline-item mb-6">
+                            <div class="timeline-dot"></div>
+                            <h4 class="font-semibold">Fase 1: MEI</h4>
+                            <p class="text-sm">Validação do modelo de negócio com custos mínimos</p>
+                        </div>
+                        
+                        <div class="timeline-item mb-6">
+                            <div class="timeline-dot"></div>
+                            <h4 class="font-semibold">Fase 2: Aproximação do Limite</h4>
+                            <p class="text-sm">Preparação para transição com suporte contábil</p>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4 class="font-semibold">Fase 3: Microempresa (ME)</h4>
+                            <p class="text-sm">Migração para o Simples Nacional com estrutura expandida</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contabilidade Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-blue-100 text-blue-800 text-sm font-semibold px-4 py-1 rounded-full mb-2">Passo 5</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Contabilidade como Ferramenta de Gestão</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Para nós, a contabilidade não é uma obrigação. É um instrumento de gestão estratégico.</p>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-8 shadow-md">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm">
+                            <div class="text-center mb-6">
+                                <i class="fas fa-chart-pie text-5xl text-blue-600 mb-4"></i>
+                                <h3 class="text-2xl font-bold">Investimento, não Gasto</h3>
+                            </div>
+                            <p class="text-gray-700 mb-4">Um bom contador não é um gasto, é um investimento. Ele nos ajuda a:</p>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Otimizar a carga tributária</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Analisar os dados do negócio</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                    <span>Tomar decisões inteligentes</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-1/2">
+                        <div class="bg-blue-100 p-6 rounded-2xl">
+                            <h3 class="text-2xl font-bold mb-4">Transparência e Controle</h3>
+                            <p class="mb-6">Ter um fluxo de caixa transparente e controlado, com a ajuda de um contador, é a prova de que o negócio é viável e sustentável.</p>
+                            
+                            <div class="bg-white p-4 rounded-lg mb-4">
+                                <h4 class="font-semibold mb-2">Vantagens da Contabilidade Estratégica</h4>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-eye text-blue-600 mr-2"></i>
+                                        <span class="text-sm">Transparência</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-lock text-blue-600 mr-2"></i>
+                                        <span class="text-sm">Segurança</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-bullseye text-blue-600 mr-2"></i>
+                                        <span class="text-sm">Foco Estratégico</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <i class="fas fa-rocket text-blue-600 mr-2"></i>
+                                        <span class="text-sm">Crescimento</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusão -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Construindo uma Empresa Sólida</h2>
+                <p class="text-xl text-gray-700 mb-8">O que apresentamos aqui é mais do que um plano de vendas. É a prova de que estamos construindo uma empresa sólida, com alicerces contábeis e fiscais que garantem a segurança do capital e a oportunidade de um crescimento de excelência.</p>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-bold mb-4">Próximos Passos</h3>
+                    
+                    <div class="flex flex-wrap justify-center gap-4 mb-6">
+                        <div class="flex items-center bg-blue-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-file-alt text-blue-700 mr-2"></i>
+                            <span>Abertura do MEI</span>
+                        </div>
+                        <div class="flex items-center bg-blue-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-calculator text-blue-700 mr-2"></i>
+                            <span>Organização Fiscal</span>
+                        </div>
+                        <div class="flex items-center bg-blue-50 px-4 py-2 rounded-full">
+                            <i class="fas fa-chart-line text-blue-700 mr-2"></i>
+                            <span>Monitoramento</span>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        // Animate progress bars on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            // MEI progress bar animation
+            const meiProgress = document.getElementById('mei-progress');
+            meiProgress.style.width = '62%'; // Approximately R$50k / R$81k
+            
+            // Step animation on scroll
+            const stepContainers = document.querySelectorAll('.step-container');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('step-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            stepContainers.forEach(container => {
+                observer.observe(container);
+            });
+        });
+    </script>
+</body>
+</html>
